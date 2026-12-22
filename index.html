@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meerim Kamchybekova</title>
+<meta name="claude:search" content="Portfolio of Meerim Kamchybekova, an education technology and operations leader in Chicago. Covers her work at Cayu AI, Lessi AI, Tutelligence at Harvard Innovation Labs, UNESCO and the U.S. Department of State. Includes her story as a new mom returning to work and a link to her full resume.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBFAF7; --silk:#F4F1EC; --card:#FFFFFF;
+  --ink:#312E29; --soft:#8E887F; --faint:#B5AFA6;
+  --line:#E9E4DD; --blush:#D8A8A0; --blush-soft:#F3E4E0;
+  --display:"Cormorant Garamond",serif; --body:"Jost",sans-serif;
+}
+*{box-sizing:border-box}
+html{color-scheme:light; scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--body); font-weight:300; font-size:17px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--blush-soft)}
+
+/* silk backdrop */
+.silk{
+  position:fixed; inset:0; z-index:-1; overflow:hidden;
+  background:
+    radial-gradient(900px 600px at 15% -5%, #FFFFFF 0%, transparent 60%),
+    radial-gradient(1100px 700px at 95% 20%, #F5F1EA 0%, transparent 65%),
+    radial-gradient(900px 900px at 40% 110%, #F6F2EC 0%, transparent 60%),
+    var(--bg);
+}
+.silk svg{position:absolute; inset:0; width:100%; height:100%}
+
+.wrap{max-width:880px; margin:0 auto; padding:0 28px}
+
+/* kicker + headings */
+.kicker{
+  font-size:.72rem; letter-spacing:.34em; text-transform:uppercase;
+  color:var(--soft); font-weight:400;
+}
+h1,h2,h3{font-family:var(--display); font-weight:500; margin:0}
+h2{font-size:2rem; letter-spacing:.01em; margin:0 0 6px}
+.rule{width:44px; height:1px; background:var(--blush); margin:18px 0 34px}
+
+/* hero */
+header.hero{min-height:88vh; display:flex; flex-direction:column; justify-content:center; padding:90px 0 60px}
+.hero-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:70px; align-items:center}
+.portrait{position:relative; max-width:350px; justify-self:end}
+.portrait img{
+  display:block; width:100%; aspect-ratio:3/4; object-fit:cover; object-position:56% 38%;
+  border-radius:999px 999px 28px 28px;
+  box-shadow:0 36px 80px -40px rgba(49,46,41,.38);
+}
+.portrait::after{
+  content:""; position:absolute; inset:-14px; pointer-events:none;
+  border:1px solid var(--line); border-radius:999px 999px 38px 38px;
+}
+.portrait .dot{
+  position:absolute; right:-7px; top:22%; width:14px; height:14px;
+  border-radius:50%; background:var(--blush);
+}
+@media(max-width:760px){
+  .hero-grid{grid-template-columns:1fr; gap:48px}
+  .portrait{justify-self:start; max-width:265px}
+}
+.hero h1{font-size:clamp(3rem,8vw,5.4rem); line-height:1.04; letter-spacing:.005em}
+.hero h1 em{font-style:italic; font-weight:400; color:var(--soft)}
+.hero .kicker{margin-bottom:26px}
+.lede{max-width:560px; font-size:1.12rem; color:#55504A; margin:30px 0 40px}
+.cta{display:flex; gap:14px; flex-wrap:wrap; align-items:center}
+.btn{
+  display:inline-block; text-decoration:none; font-family:var(--body);
+  font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; font-weight:400;
+  padding:15px 30px; border-radius:999px; transition:all .25s ease;
+}
+.btn.primary{background:var(--ink); color:#FDFCFA}
+.btn.primary:hover{background:#000}
+.btn.ghost{color:var(--ink); border:1px solid var(--line); background:rgba(255,255,255,.5)}
+.btn.ghost:hover{border-color:var(--blush)}
+.hero .meta{margin-top:56px; font-size:.82rem; letter-spacing:.08em; color:var(--faint)}
+.hero .meta a{color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line)}
+.hero .meta a:hover{color:var(--ink); border-color:var(--blush)}
+
+section{padding:76px 0}
+section + section{border-top:1px solid var(--line)}
+
+/* press bar */
+.marks{
+  display:flex; flex-wrap:wrap; gap:26px 44px; align-items:center;
+  justify-content:space-between; padding:34px 0;
+  border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+}
+.marks span{
+  font-family:var(--body); font-weight:400; font-size:.78rem;
+  letter-spacing:.3em; text-transform:uppercase; color:var(--faint); white-space:nowrap;
+}
+
+/* about */
+.about p{max-width:640px; font-size:1.05rem; color:#4C4740}
+.about p + p{margin-top:18px}
+
+/* experience */
+.job{display:grid; grid-template-columns:170px 1fr; gap:10px 44px; padding:34px 0}
+.job + .job{border-top:1px solid var(--line)}
+.job .when{font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--faint); padding-top:7px}
+.job h3{font-size:1.45rem}
+.job .co{font-family:var(--body); font-size:.8rem; letter-spacing:.24em; text-transform:uppercase; color:var(--blush); font-weight:400; display:block; margin:7px 0 12px}
+.job p{margin:0; color:#55504A; max-width:580px}
+.job ul{margin:12px 0 0; padding:0; list-style:none; max-width:580px}
+.job li{position:relative; padding-left:22px; margin:8px 0; color:#55504A; font-size:.97rem}
+.job li::before{content:""; position:absolute; left:0; top:.62em; width:8px; height:1px; background:var(--blush)}
+@media(max-width:640px){.job{grid-template-columns:1fr; gap:4px 0}.job .when{padding-top:0}}
+
+/* founder strip */
+.strip{
+  background:var(--silk); border-radius:26px; padding:48px 50px;
+  font-family:var(--display); font-size:1.55rem; line-height:1.45; font-weight:500;
+  max-width:760px;
+}
+.strip em{font-style:italic; color:var(--soft)}
+@media(max-width:640px){.strip{padding:34px 26px; font-size:1.3rem}}
+
+/* featured build */
+.feature{
+  background:var(--card); border:1px solid var(--line); border-radius:26px;
+  padding:46px 50px; box-shadow:0 24px 60px -40px rgba(49,46,41,.18);
+}
+.feature h3{font-size:1.9rem}
+.feature .co{font-family:var(--body); font-size:.76rem; letter-spacing:.26em; text-transform:uppercase; color:var(--blush); font-weight:400}
+.feature p{color:#55504A; max-width:600px}
+.feature .links{display:flex; gap:22px; flex-wrap:wrap; margin-top:22px}
+.feature .links a{
+  font-size:.78rem; letter-spacing:.2em; text-transform:uppercase; font-weight:400;
+  color:var(--ink); text-decoration:none; border-bottom:1px solid var(--blush); padding-bottom:3px;
+}
+.feature .links a:hover{color:var(--blush)}
+@media(max-width:640px){.feature{padding:32px 26px}}
+
+/* mission */
+.mission blockquote{
+  margin:0; font-family:var(--display); font-weight:500; font-style:italic;
+  font-size:clamp(1.5rem,3.4vw,2.1rem); line-height:1.5; max-width:720px; color:#413D37;
+}
+.mission blockquote::before{content:"“"; color:var(--blush); font-size:1.4em; line-height:0; vertical-align:-.12em; margin-right:2px}
+.mission .body{max-width:640px; margin-top:30px; color:#55504A}
+.mission .body p+p{margin-top:16px}
+
+/* footer */
+footer{padding:80px 0 90px; border-top:1px solid var(--line); text-align:center}
+footer .kicker{margin-bottom:18px}
+footer .big{font-family:var(--display); font-size:clamp(1.8rem,4vw,2.6rem); font-weight:500}
+footer .big a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--blush)}
+footer .big a:hover{color:var(--blush)}
+footer .sub{margin-top:22px; font-size:.82rem; letter-spacing:.1em; color:var(--faint)}
+footer .sub a{color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<div class="silk" aria-hidden="true">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/>
+        <stop offset="1" stop-color="#EFEAE2" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="s2" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#F2E7E2" stop-opacity=".55"/>
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+      </linearGradient>
+      <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+    </defs>
+    <path d="M-100,220 C300,80 520,360 820,260 C1120,160 1260,40 1560,140 L1560,-80 L-100,-80 Z" fill="url(#s1)" filter="url(#blur)"/>
+    <path d="M-100,760 C260,620 560,880 900,740 C1180,626 1340,700 1560,620 L1560,980 L-100,980 Z" fill="url(#s2)" filter="url(#blur)"/>
+  </svg>
+</div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-grid">
+      <div>
+        <h1>Meerim<br>Kamchybekova<em>.</em></h1>
+        <p class="lede">Educator turned AI-native operator. I build the programs, partnerships and quiet systems that let ambitious teams — and busy moms — stop chasing spreadsheets.</p>
+        <div class="cta">
+          <a class="btn primary" href="resume.html">View my résumé</a>
+          <a class="btn ghost" href="#mission">Why I'm here</a>
+        </div>
+        <div class="meta">
+          <a href="mailto:meerimbilim@gmail.com">meerimbilim@gmail.com</a> &nbsp;·&nbsp;
+          <a href="https://www.linkedin.com/in/meerimkam/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="me.jpg" alt="Meerim Kamchybekova">
+        <span class="dot"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="marks" aria-label="Institutions">
+    <span>Harvard GSE</span><span>MIT</span><span>UNESCO</span><span>U.S. Dept of State</span><span>TEDxHarvard Square</span>
+  </div>
+
+  <section class="about" id="about">
+    <div class="kicker">About</div>
+    <h2>A short introduction</h2>
+    <div class="rule"></div>
+    <p>I spent my twenties teaching — 340 program hours in a U.S. Embassy classroom in Bishkek, then training teachers across seven regions of Kyrgyzstan. That took me to a Harvard M.Ed. as a Presidential Scholar, into co-founding an EdTech venture at Harvard Innovation Labs, and onward to AI startups where I was the first hire building programs from zero.</p>
+    <p>Along the way I became a mom. Motherhood taught me, faster than any job, what it means to run operations with no margin for error — and what it feels like when the systems that are supposed to support you fall apart. I now build with both educations: the Harvard one, and that one.</p>
+  </section>
+
+  <section id="experience">
+    <div class="kicker">Experience</div>
+    <h2>Where I've worked</h2>
+    <div class="rule"></div>
+
+    <div class="job">
+      <div class="when">Jul 2025 — Present</div>
+      <div>
+        <h3>Founding GTM Hire</h3>
+        <span class="co">Cayu AI · Agentic AI software-building platform · Remote</span>
+        <ul>
+          <li>Built the design partner program from scratch: 100+ applicants screened to 30 partners, converting to 25 paying customers.</li>
+          <li>Launched founder and partner programs, selecting 75 participants from 150+ applicants, with onboarding, walkthroughs and engineering access.</li>
+          <li>Partnered with Aspire Institute on a global AI hackathon — 4,000+ registrations across 80+ countries; established partnerships including TEDxHarvard Square.</li>
+          <li>Built the new-user onboarding and activation workflows, cutting time-to-value by 30%, with account-health tracking to flag adoption risks early.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Sep 2024 — Jun 2025</div>
+      <div>
+        <h3>Growth &amp; AI Enablement</h3>
+        <span class="co">Lessi.ai · Chicago</span>
+        <ul>
+          <li>Ran 100+ customer discovery interviews to find adoption barriers; findings shipped as a product feature.</li>
+          <li>Produced 30+ onboarding and education content pieces that improved lead quality and activation.</li>
+          <li>Co-authored a practitioner research paper on AI-powered differentiated instruction for special education.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Sep 2022 — May 2024</div>
+      <div>
+        <h3>Co-Founder</h3>
+        <span class="co">Tutelligence · Harvard Innovation Labs</span>
+        <ul>
+          <li>Co-founded an AI education platform at Harvard Innovation Labs; built the partner network from zero.</li>
+          <li>Secured 15+ institutional letters of intent, including a national government stakeholder at Deputy Chairman level.</li>
+          <li>Led workshops with 50+ participants and built an early pipeline with ministries and education-sector stakeholders.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="when">Sep — Dec 2023</div>
+      <div>
+        <h3>Education Policy Consultant</h3>
+        <span class="co">UNESCO &amp; Egypt Ministry of Education · Cairo</span>
+        <ul>
+          <li>Developed policy recommendations on early-childhood enrollment barriers using the Bardach framework; co-authored published findings.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="strip">
+      I've been <em>employee number one</em> and I've been <em>the co-founder</em> — the person who turns a blank page into a program, a pipeline, a working system. That zero-to-one muscle is the thing I bring everywhere.
+    </div>
+  </section>
+
+  <section id="build">
+    <div class="kicker">Featured build</div>
+    <h2>Little Dreamer</h2>
+    <div class="rule"></div>
+    <div class="feature">
+      <span class="co">A baby diary &amp; health record — built AI-natively, in one afternoon</span>
+      <h3 style="margin-top:10px">Born from a real problem</h3>
+      <p>Every time our insurance changed, I lost access to our pediatric portal — and the records inside it. So I built our family's own: a storybook diary with voice notes for my baby to hear one day, WHO growth charts, milestones, an immunization checklist and a doctor-visit calendar. No sign-in, works on a phone.</p>
+      <div class="links">
+        <a href="https://meerimbilim.github.io/little-dreamer/" target="_blank" rel="noopener">Try the live app</a>
+        <a href="https://github.com/meerimbilim/little-dreamer" target="_blank" rel="noopener">See the code</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission" id="mission">
+    <div class="kicker">Why Tot Squad</div>
+    <h2>The mission part</h2>
+    <div class="rule"></div>
+    <blockquote>I navigated motherhood alone, and I remember exactly what I needed and never got. I want to build for moms in their own language — because I speak it now.</blockquote>
+    <div class="body">
+      <p>I'm a new mom coming back to work. As a first-time mom I struggled — with sleep, with systems, with the thousand small logistics nobody funds or organizes. Everyone congratulates the baby; nobody shows up for the help.</p>
+      <p>That's why MotherFund stops me in my tracks. "Let your people fund real help" is the thing I wish someone had built for me. I want to spend this next chapter working with other moms, building the workflows and programs that make support actually arrive — with the operator's toolkit I built at Harvard and in startups, and the empathy I earned at 3am.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="kicker">Let's talk</div>
+    <div class="big"><a href="mailto:meerimbilim@gmail.com">meerimbilim@gmail.com</a></div>
+    <div class="sub"><a href="https://www.linkedin.com/in/meerimkam/" target="_blank" rel="noopener">linkedin.com/in/meerimkam</a> &nbsp;·&nbsp; <a href="resume.html">Résumé</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
