@@ -10,9 +10,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FBFAF7; --silk:#F4F1EC; --card:#FFFFFF;
-  --ink:#312E29; --soft:#8E887F; --faint:#B5AFA6;
-  --line:#E9E4DD; --blush:#D8A8A0; --blush-soft:#F3E4E0;
+  --bg:#F7F4EA; --silk:#ECE9DB; --card:#FFFFFF;
+  --ink:#3B2333; --soft:#6E5361; --faint:#7E5F70;
+  --line:#E3DECE; --blush:#DD9AAE; --rose:#6B2B45; --blush-soft:#F4DFE6; --green:#7FA054; --lime:#E4EFD2;
   --display:"Cormorant Garamond",serif; --body:"Jost",sans-serif;
 }
 *{box-sizing:border-box}
@@ -40,11 +40,11 @@ body{
 /* kicker + headings */
 .kicker{
   font-size:.72rem; letter-spacing:.34em; text-transform:uppercase;
-  color:var(--soft); font-weight:400;
+  color:var(--rose); font-weight:400;
 }
 h1,h2,h3{font-family:var(--display); font-weight:500; margin:0}
 h2{font-size:2rem; letter-spacing:.01em; margin:0 0 6px}
-.rule{width:44px; height:1px; background:var(--blush); margin:18px 0 34px}
+.rule{width:44px; height:2px; background:linear-gradient(90deg,var(--rose),var(--blush)); margin:18px 0 34px}
 
 /* hero */
 header.hero{min-height:88vh; display:flex; flex-direction:column; justify-content:center; padding:90px 0 60px}
@@ -68,19 +68,19 @@ header.hero{min-height:88vh; display:flex; flex-direction:column; justify-conten
   .portrait{justify-self:start; max-width:265px}
 }
 .hero h1{font-size:clamp(3rem,8vw,5.4rem); line-height:1.04; letter-spacing:.005em}
-.hero h1 em{font-style:italic; font-weight:400; color:var(--soft)}
+.hero h1 em{font-style:italic; font-weight:400; color:var(--rose)}
 .hero .kicker{margin-bottom:26px}
-.lede{max-width:560px; font-size:1.12rem; color:#55504A; margin:30px 0 40px}
+.lede{max-width:560px; font-size:1.12rem; color:#46313E; margin:30px 0 40px}
 .cta{display:flex; gap:14px; flex-wrap:wrap; align-items:center}
 .btn{
   display:inline-block; text-decoration:none; font-family:var(--body);
   font-size:.8rem; letter-spacing:.22em; text-transform:uppercase; font-weight:400;
   padding:15px 30px; border-radius:999px; transition:all .25s ease;
 }
-.btn.primary{background:var(--ink); color:#FDFCFA}
-.btn.primary:hover{background:#000}
+.btn.primary{background:var(--rose); color:#FBF3EC}
+.btn.primary:hover{background:#541F35}
 .btn.ghost{color:var(--ink); border:1px solid var(--line); background:rgba(255,255,255,.5)}
-.btn.ghost:hover{border-color:var(--blush)}
+.btn.ghost:hover{border-color:var(--green)}
 .hero .meta{margin-top:56px; font-size:.82rem; letter-spacing:.08em; color:var(--faint)}
 .hero .meta a{color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line)}
 .hero .meta a:hover{color:var(--ink); border-color:var(--blush)}
@@ -108,20 +108,20 @@ section + section{border-top:1px solid var(--line)}
 .job + .job{border-top:1px solid var(--line)}
 .job .when{font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--faint); padding-top:7px}
 .job h3{font-size:1.45rem}
-.job .co{font-family:var(--body); font-size:.8rem; letter-spacing:.24em; text-transform:uppercase; color:var(--blush); font-weight:400; display:block; margin:7px 0 12px}
-.job p{margin:0; color:#55504A; max-width:580px}
+.job .co{font-family:var(--body); font-size:.8rem; letter-spacing:.24em; text-transform:uppercase; color:var(--rose); font-weight:400; display:block; margin:7px 0 12px}
+.job p{margin:0; color:#46313E; max-width:580px}
 .job ul{margin:12px 0 0; padding:0; list-style:none; max-width:580px}
-.job li{position:relative; padding-left:22px; margin:8px 0; color:#55504A; font-size:.97rem}
-.job li::before{content:""; position:absolute; left:0; top:.62em; width:8px; height:1px; background:var(--blush)}
+.job li{position:relative; padding-left:22px; margin:8px 0; color:#46313E; font-size:.97rem}
+.job li::before{content:""; position:absolute; left:0; top:.62em; width:8px; height:2px; background:var(--green)}
 @media(max-width:640px){.job{grid-template-columns:1fr; gap:4px 0}.job .when{padding-top:0}}
 
 /* founder strip */
 .strip{
-  background:var(--silk); border-radius:26px; padding:48px 50px;
+  background:var(--lime); border-radius:26px; padding:48px 50px;
   font-family:var(--display); font-size:1.55rem; line-height:1.45; font-weight:500;
   max-width:760px;
 }
-.strip em{font-style:italic; color:var(--soft)}
+.strip em{font-style:italic; color:var(--rose)}
 @media(max-width:640px){.strip{padding:34px 26px; font-size:1.3rem}}
 
 /* featured build */
@@ -130,14 +130,14 @@ section + section{border-top:1px solid var(--line)}
   padding:46px 50px; box-shadow:0 24px 60px -40px rgba(49,46,41,.18);
 }
 .feature h3{font-size:1.9rem}
-.feature .co{font-family:var(--body); font-size:.76rem; letter-spacing:.26em; text-transform:uppercase; color:var(--blush); font-weight:400}
-.feature p{color:#55504A; max-width:600px}
+.feature .co{font-family:var(--body); font-size:.76rem; letter-spacing:.26em; text-transform:uppercase; color:var(--rose); font-weight:400}
+.feature p{color:#46313E; max-width:600px}
 .feature .links{display:flex; gap:22px; flex-wrap:wrap; margin-top:22px}
 .feature .links a{
   font-size:.78rem; letter-spacing:.2em; text-transform:uppercase; font-weight:400;
-  color:var(--ink); text-decoration:none; border-bottom:1px solid var(--blush); padding-bottom:3px;
+  color:var(--ink); text-decoration:none; border-bottom:1px solid var(--green); padding-bottom:3px;
 }
-.feature .links a:hover{color:var(--blush)}
+.feature .links a:hover{color:var(--green)}
 @media(max-width:640px){.feature{padding:32px 26px}}
 
 /* mission */
@@ -145,16 +145,16 @@ section + section{border-top:1px solid var(--line)}
   margin:0; font-family:var(--display); font-weight:500; font-style:italic;
   font-size:clamp(1.5rem,3.4vw,2.1rem); line-height:1.5; max-width:720px; color:#413D37;
 }
-.mission blockquote::before{content:"“"; color:var(--blush); font-size:1.4em; line-height:0; vertical-align:-.12em; margin-right:2px}
-.mission .body{max-width:640px; margin-top:30px; color:#55504A}
+.mission blockquote::before{content:"“"; color:var(--rose); font-size:1.4em; line-height:0; vertical-align:-.12em; margin-right:2px}
+.mission .body{max-width:640px; margin-top:30px; color:#46313E}
 .mission .body p+p{margin-top:16px}
 
 /* footer */
 footer{padding:80px 0 90px; border-top:1px solid var(--line); text-align:center}
 footer .kicker{margin-bottom:18px}
 footer .big{font-family:var(--display); font-size:clamp(1.8rem,4vw,2.6rem); font-weight:500}
-footer .big a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--blush)}
-footer .big a:hover{color:var(--blush)}
+footer .big a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--rose)}
+footer .big a:hover{color:var(--rose)}
 footer .sub{margin-top:22px; font-size:.82rem; letter-spacing:.1em; color:var(--faint)}
 footer .sub a{color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line)}
 </style>
@@ -166,10 +166,10 @@ footer .sub a{color:var(--soft); text-decoration:none; border-bottom:1px solid v
     <defs>
       <linearGradient id="s1" x1="0" y1="0" x2="1" y2="1">
         <stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/>
-        <stop offset="1" stop-color="#EFEAE2" stop-opacity="0"/>
+        <stop offset="1" stop-color="#ECE8D8" stop-opacity="0"/>
       </linearGradient>
       <linearGradient id="s2" x1="1" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#F2E7E2" stop-opacity=".55"/>
+        <stop offset="0" stop-color="#F0D7E0" stop-opacity=".55"/>
         <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
       </linearGradient>
       <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
@@ -202,10 +202,6 @@ footer .sub a{color:var(--soft); text-decoration:none; border-bottom:1px solid v
       </div>
     </div>
   </header>
-
-  <div class="marks" aria-label="Institutions">
-    <span>Harvard GSE</span><span>MIT</span><span>Harvard Innovation Labs</span><span>UNESCO</span><span>TEDxHarvard Square</span>
-  </div>
 
   <section class="about" id="about">
     <div class="kicker">About</div>
