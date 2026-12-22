@@ -31,11 +31,29 @@ body{
     radial-gradient(900px 600px at 15% -5%, #FFFFFF 0%, transparent 60%),
     radial-gradient(1100px 700px at 95% 20%, #F5F1EA 0%, transparent 65%),
     radial-gradient(900px 900px at 40% 110%, #F6F2EC 0%, transparent 60%),
+    linear-gradient(90deg, rgba(221,154,174,.30) 0%, transparent 15%, transparent 85%, rgba(197,219,156,.45) 100%),
+    radial-gradient(700px 900px at 0% 75%, rgba(207,226,172,.5) 0%, transparent 60%),
+    radial-gradient(700px 900px at 100% 8%, rgba(221,154,174,.35) 0%, transparent 60%),
     var(--bg);
 }
 .silk svg{position:absolute; inset:0; width:100%; height:100%}
+.silk::before,.silk::after{content:""; position:absolute; top:0; bottom:0; width:1px}
+.silk::before{left:36px; background:linear-gradient(180deg, transparent, var(--blush) 15%, var(--rose) 50%, var(--blush) 85%, transparent)}
+.silk::after{right:36px; background:linear-gradient(180deg, transparent, var(--green) 15%, var(--rose) 50%, var(--green) 85%, transparent)}
+@media(max-width:1200px){.silk::before,.silk::after{display:none}}
 
-.wrap{max-width:880px; margin:0 auto; padding:0 28px}
+.wrap{max-width:980px; margin:0 auto; padding:0 28px}
+@media(min-width:1500px){
+  .wrap{max-width:1240px}
+  .hero h1{font-size:6.4rem}
+  .portrait{max-width:440px}
+  .lede{max-width:640px; font-size:1.22rem}
+  .about p{max-width:720px; font-size:1.12rem}
+  .job p,.job ul{max-width:680px}
+  .mission blockquote{max-width:840px}
+  .mission .body{max-width:720px}
+  .feature p{max-width:700px}
+}
 
 /* kicker + headings */
 .kicker{
