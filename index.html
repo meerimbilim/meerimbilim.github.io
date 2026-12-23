@@ -158,6 +158,16 @@ section + section{border-top:1px solid var(--line)}
 .feature .links a:hover{color:var(--green)}
 @media(max-width:640px){.feature{padding:32px 26px}}
 
+/* selected work */
+.workgrid{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+.work{display:block; background:var(--card); border:1px solid var(--line); border-radius:22px; padding:28px 30px; text-decoration:none; color:inherit; transition:border-color .2s, transform .2s}
+.work:hover{border-color:var(--blush); transform:translateY(-2px)}
+.work h3{font-size:1.5rem; margin:8px 0 10px}
+.work .co{font-family:var(--body); font-size:.72rem; letter-spacing:.24em; text-transform:uppercase; color:var(--rose); font-weight:400}
+.work p{color:#46313E; font-size:.98rem; margin:0}
+.work .go{display:inline-block; margin-top:16px; font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ink); border-bottom:1px solid var(--green); padding-bottom:3px}
+@media(max-width:700px){.workgrid{grid-template-columns:1fr}}
+
 /* mission */
 .mission blockquote{
   margin:0; font-family:var(--display); font-weight:500; font-style:italic;
@@ -303,6 +313,26 @@ footer .sub a{color:var(--soft); text-decoration:none; border-bottom:1px solid v
         <a href="https://meerimbilim.github.io/little-dreamer/" target="_blank" rel="noopener">Try the live app</a>
         <a href="https://github.com/meerimbilim/little-dreamer" target="_blank" rel="noopener">See the code</a>
       </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="kicker">Selected work</div>
+    <h2>Built for small businesses</h2>
+    <div class="rule"></div>
+    <div class="workgrid">
+      <a class="work" href="https://www.premiumprinting.io/quote" target="_blank" rel="noopener">
+        <span class="co">Custom print shop &middot; E-commerce</span>
+        <h3>Premium Printing</h3>
+        <p>Online ordering and quote flow for a custom printing business &mdash; t&#8209;shirts, signage, truck signs and promo products, from artwork upload to checkout.</p>
+        <span class="go">premiumprinting.io &nearr;</span>
+      </a>
+      <a class="work" href="https://joygardenlearningcenter.com" target="_blank" rel="noopener">
+        <span class="co">Early learning center &middot; Education</span>
+        <h3>Joy Garden Learning Center</h3>
+        <p>Web presence for a preschool and early-learning center in Streamwood, IL &mdash; programs by age, enrichment activities and tour scheduling for enrolling families.</p>
+        <span class="go">joygardenlearningcenter.com &nearr;</span>
+      </a>
     </div>
   </section>
 
